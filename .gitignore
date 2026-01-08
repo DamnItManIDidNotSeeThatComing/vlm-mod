@@ -1,0 +1,5 @@
+huggingface_diagrams/
+__pycache__/
+synthetic_diagrams_large/
+*.pth
+.env
